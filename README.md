@@ -1,3 +1,30 @@
+# chathub-free
+
+A fork of [ChatHub](https://github.com/chathub-dev/chathub) (GPL-3.0) with the premium paywall removed. Ask one question and get answers from several chatbots side by side, using your existing web logins (ChatGPT, Claude, Gemini and others), so no API keys are needed.
+
+## Changes from upstream
+
+- All features unlocked: more than two chatbots at once, web access and history search. No license key check.
+- Analytics removed (Plausible).
+- Premium entry removed from the sidebar.
+- Fixed a TypeScript error that broke `npm run build` with a recent `tsc`.
+
+## Build and install (Chrome / Chromium / Edge)
+
+```bash
+npm install
+npm run build
+```
+
+Then open `chrome://extensions`, enable Developer mode, click "Load unpacked" and choose the `dist` folder. Sign in to chatgpt.com, claude.ai and gemini.google.com in the same browser first.
+
+## Notes
+
+- The Gemini web mode (`bard` bot) in upstream may be out of date against the current Gemini site. Report problems as issues.
+- Not affiliated with ChatHub. Licensed GPL-3.0, same as upstream. The original README follows.
+
+---
+
 <p align="center">
     <img src="./src/assets/icon.png" width="150">
 </p>
